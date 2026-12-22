@@ -10,5 +10,5 @@ FetchContent_MakeAvailable(glfw)
 target_link_libraries(app PRIVATE glfw)
 
 # add opengl
-find_package(OpenGL REQUIRED)
-target_link_libraries(app PRIVATE glfw OpenGL::GL)
+find_package(OpenGL 3.3 REQUIRED)
+target_link_libraries(app PRIVATE glad glfw OpenGL::GL)
