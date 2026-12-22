@@ -1,4 +1,8 @@
-add_executable(app main.cpp)
+add_executable(
+        app main.cpp
+            main.h
+        variables/app_colors.h
+)
 
 include(FetchContent)
 
